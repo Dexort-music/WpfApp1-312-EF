@@ -1,0 +1,27 @@
+﻿<Window x:Class="WpfApp1_312_EF.AddProductWindowAlt"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1_312_EF"
+        mc:Ignorable="d"
+        Title="AddProductWindowAlt" Height="319" Width="248">
+    <Grid>
+        <StackPanel Margin="8px">
+            <Label Content="Name"/>
+            <TextBox x:Name="tbProductName"/>
+            <Label Content="Category"/>
+            <ComboBox x:Name="cbCategory"/>
+            <Label Content="Brand"/>
+            <ComboBox x:Name="cbBrand"/>
+            <Label Content="ModelYear"/>
+            <TextBox x:Name="tbModelYear"/>
+            <Label Content="ListPrice"/>
+            <TextBox x:Name="tbListPrice"/>
+            <StackPanel HorizontalAlignment="Right" Margin="0 8px" Orientation="Horizontal">
+                <Button Margin="8px 0" Content="Save" Click="ButtonOk_Click"/>
+                <Button Content="Cancel" Click="ButtonCancel_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
